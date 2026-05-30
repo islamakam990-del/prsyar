@@ -1,0 +1,6 @@
+{
+  "name": "پرسیار و وەڵام",
+  "description": "کایە و یاری کویزی ئاینی زیرەک بە زمانی کوردی، پڕ لە پرسیاری بەپێز لەگەڵ دروستکەری زیرەکی پرسیارەکان بە یارمەتی ژیری دەستکرد (AI)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
